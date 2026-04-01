@@ -1,0 +1,20 @@
+description: foreboding_florence
+config:
+  dns:
+    threads: 25
+    brute_threads: 1000
+  modules:
+    stdout:
+      format: json
+  deps:
+    behavior: force_install
+exclude_flags:
+- passive
+flags:
+- cloud-enum
+- subdomain-enum
+modules:
+- httpx
+output_modules:
+- subdomains
+silent: true

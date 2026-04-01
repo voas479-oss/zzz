@@ -1,0 +1,30 @@
+
+=== Сканирование 2026-03-18 10:46:09.332986 ===
+Команда: wsl ~/bbot-env/bin/bbot bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -m badsecrets,code_repository,credshed --tor --random-agent --cf-bypass --stealth --depth 2 --max-depth 5 -o ./bbot_rezults -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-03-18 10:46:20.626308 ===
+Команда: wsl ~/bbot-env/bin/bbot bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -m badsecrets,code_repository,credshed --tor --random-agent --cf-bypass --stealth --depth 2 --max-depth 5 -o ./bbot_rezults -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-03-18 10:46:35.931102 ===
+Команда: wsl ~/bbot-env/bin/bbot bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -m badsecrets,code_repository,credshed --tor --random-agent --cf-bypass --stealth --depth 2 --max-depth 5 -o ./bbot_rezults -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:27:11.963521 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt-t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -p passive -m httpx -ef passive --random-agent --cf-bypass --stealth -json -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:30:05.127831 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt-t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -p cloud-enum -rf passive -json -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:32:13.752398 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -p cloud-enum -ef passive -json -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:34:05.594087 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -p cloud-enum -ef passive -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:36:59.103753 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/botnew/targets.txt -p service-enum -ef passive -m httpx -json -o /mnt/c/Users/ihor/Desktop/botnew/bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:39:18.837010 ===
+Команда: bbot -t targets.txt -p cloud-enum -ef passive --install-all-deps -json -m httpx -o ./bbot_scan_results.json
+
+=== Сканирование 2026-04-01 14:43:21.389157 ===
+Команда: wsl ~/bbot-env/bin/bbot -t /mnt/c/Users/ihor/Desktop/bott/bbot_gui_restored/botnew/targets.txt -p cloud-enum -ef passive --force-deps -json -m httpx -o /mnt/c/Users/ihor/Desktop/bott/bbot_gui_restored/botnew/bbot_scan_results.json
